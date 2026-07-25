@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Bank Statement OCR Parser",
+  "description": "Extract transactions from bank statement PDFs, JPGs, and PNGs with AI OCR, automated tax categorization, interactive verification dashboard, historical storage, and QuickBooks/Xero export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
